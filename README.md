@@ -93,19 +93,13 @@
 <br/><hr/><br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/GITHUB_STATS-000000?style=for-the-badge&logo=github&logoColor=white" />
-  <br/><br/>
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=Juanestebane926&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanestebane926&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-
+  <img src="https://img.shields.io/badge/CONTACT_ME-000000?style=for-the-badge&logo=google-messages&logoColor=white" />
   <br/><br/>
   
   <a href="https://linkedin.com/in/juan-esteban-cuello-andrade">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:juanestebane926@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Write_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
